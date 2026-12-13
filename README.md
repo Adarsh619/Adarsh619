@@ -1,6 +1,6 @@
 <!-- Animated SVGs in ./assets are generated; effects are inspired by React Bits (Aurora, Dot Grid, Star Border, Rotating Text, Logo Loop) and Vanta (NET) -->
 <a href="https://adarsh619.github.io/my-portfolio/">
-  <img src="./assets/hero.svg" alt="Hi, I'm Adarsh Pradhan. I build SaaS platforms, marketplaces, AI-powered apps and full-stack apps. Full-stack developer, open to full-stack developer roles in Bengaluru." width="100%" />
+  <img src="./assets/hero.svg" alt="Hi, I'm Adarsh Pradhan. I build SaaS platforms, marketplaces, AI-powered apps and full-stack apps. Full-Stack & AI Engineer, open to full-stack and AI engineering roles in Bengaluru." width="100%" />
 </a>
 
 <p align="center">
@@ -13,40 +13,43 @@
 
 ## 👋 About me
 
-**Full-Stack Developer Intern at Nexvia Technologies** · Bengaluru
+**Full-Stack & AI Engineer** · Bengaluru
 
-I build **SaaS platforms, marketplaces and AI-powered apps** with TypeScript, React, Next.js, Node.js and PostgreSQL, and I take them from database design to deployment. At Nexvia I've shipped two live platforms: **TaskFlow**, a multi-tenant project management SaaS, and **ShopSphere**, a multi-vendor marketplace, with **513 automated tests** between them. Outside work I'm building **PaperWeave**, an AI research assistant; earlier projects include **Groundwork**, a PDF assistant that cites its pages, and **Aizen Map**, live on Netlify.
+I build **SaaS platforms, marketplaces and LLM apps** with TypeScript, React, Next.js, Node.js, Python and PostgreSQL, and I take them from database design to deployment. As a Full-Stack Developer Intern at Nexvia (Oct – Dec 2026) I shipped two live platforms: **TaskFlow**, a multi-tenant project management SaaS, and **ShopSphere**, a multi-vendor marketplace, with **526 automated tests** between them. Outside work I built and deployed **PaperWeave**, an agentic GraphRAG research assistant over 9,153 arXiv papers, and **Groundwork**, a PDF assistant that cites its pages; earlier, **Aizen Map**, live on Netlify.
 
 My path into development runs through two years of **tech support and IT recruitment**. Working with users and hiring teams taught me to turn vague requests into clear requirements, stay calm under pressure, and explain technical work to anyone — and I bring that to every feature I ship.
 
-- 🎯 **Focus** — SaaS platforms · marketplaces · AI-powered apps
+- 🎯 **Focus** — SaaS platforms · marketplaces · LLM apps (RAG, GraphRAG, agents)
 - 🎓 **Education** — B.Tech in Computer Science & Engineering
 
-<img src="./assets/stats.svg" alt="8 projects built · 4 live deployments · 513 automated tests at my internship · 2 certifications" width="100%" />
+<img src="./assets/stats.svg" alt="9 projects built · 6 live deployments · 526 automated tests at my internship · 2 certifications" width="100%" />
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 🚀 Featured projects
 
 <p align="center">
-  <a href="https://taskflow-fs04.onrender.com"><img src="./assets/projects/taskflow.svg" alt="TaskFlow — multi-tenant SaaS project management platform with boards, sprints and Stripe billing. Django, React, PostgreSQL, Celery, Stripe. Live demo." width="49%" /></a>
+  <a href="https://taskflow-fs04.onrender.com"><img src="./assets/projects/taskflow.svg" alt="TaskFlow — multi-tenant SaaS project management platform with boards, sprints and Stripe billing. Node.js, TypeScript, React, PostgreSQL, Stripe. Live demo." width="49%" /></a>
   <a href="https://shopsphere-fs01.vercel.app"><img src="./assets/projects/shopsphere.svg" alt="ShopSphere — multi-vendor marketplace with one checkout and split payments. Node.js, TypeScript, PostgreSQL, Elasticsearch, Razorpay. Live demo." width="49%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Adarsh619/RAG-Knowledge-Assistant"><img src="./assets/projects/groundwork.svg" alt="Groundwork — private PDF assistant with cited answers. Next.js, Supabase, pgvector, Ollama." width="49%" /></a>
+  <a href="https://paperweave-woad.vercel.app"><img src="./assets/projects/paperweave.svg" alt="PaperWeave — agentic GraphRAG research assistant over 9,153 arXiv papers with verified citations. LangGraph, Neo4j, Qdrant, FastAPI, Next.js. Live demo." width="49%" /></a>
+  <a href="https://groundwork-rag-sooty.vercel.app"><img src="./assets/projects/groundwork.svg" alt="Groundwork — private PDF assistant with cited answers. Next.js, Supabase, pgvector, Qwen3. Live demo." width="49%" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/Adarsh619/Development-projects/tree/main/Personal-Finance-Dashboard"><img src="./assets/projects/financeflow.svg" alt="FinanceFlow — spending, budgets, goals and bills dashboard. React, TypeScript, Recharts, Supabase." width="49%" /></a>
-</p>
-<p align="center">
   <a href="https://adarsh619.github.io/my-portfolio/"><img src="./assets/projects/portfolio.svg" alt="Developer Portfolio — scroll-driven animation and an animated hero. Live site." width="49%" /></a>
-  <a href="https://aizenmap.netlify.app/"><img src="./assets/projects/aizen-map.svg" alt="Aizen Map — Bengaluru discovery app with a linked map and list. Live demo." width="49%" /></a>
 </p>
 <p align="center">
+  <a href="https://aizenmap.netlify.app/"><img src="./assets/projects/aizen-map.svg" alt="Aizen Map — Bengaluru discovery app with a linked map and list. Live demo." width="49%" /></a>
   <a href="https://github.com/Adarsh619/Development-projects/tree/main/AI-Prompt-Lab"><img src="./assets/projects/promptlab.svg" alt="PromptLab — prompt workspace with templates, model settings and plugins." width="49%" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/Adarsh619/Development-projects/tree/main/calorie-tracker"><img src="./assets/projects/calorie-track.svg" alt="Calorie Track — daily calorie log with goals and progress ring." width="49%" /></a>
 </p>
 
 <p align="center">
-  <sub>Source: <a href="https://github.com/Adarsh619/Rout_Adarsh_Pradhan_Capstone_Projects/tree/main/FS-04">TaskFlow</a> · <a href="https://github.com/Adarsh619/Rout_Adarsh_Pradhan_Capstone_Projects/tree/main/FS-01">ShopSphere</a> · <a href="https://github.com/Adarsh619/RAG-Knowledge-Assistant">Groundwork</a> · <a href="https://github.com/Adarsh619/Development-projects/tree/main/Personal-Finance-Dashboard">FinanceFlow</a> · <a href="https://github.com/Adarsh619/my-portfolio">Portfolio</a> · <a href="https://github.com/Adarsh619/Development-projects/tree/main/aizen-map">Aizen Map</a> · <a href="https://github.com/Adarsh619/Development-projects/tree/main/AI-Prompt-Lab">PromptLab</a> · <a href="https://github.com/Adarsh619/Development-projects/tree/main/calorie-tracker">Calorie Track</a></sub>
+  <sub>Source: <a href="https://github.com/Adarsh619/Rout_Adarsh_Pradhan_Capstone_Projects/tree/main/FS-04">TaskFlow</a> · <a href="https://github.com/Adarsh619/Rout_Adarsh_Pradhan_Capstone_Projects/tree/main/FS-01">ShopSphere</a> · <a href="https://github.com/Adarsh619/paperweave">PaperWeave</a> · <a href="https://github.com/Adarsh619/RAG-Knowledge-Assistant">Groundwork</a> · <a href="https://github.com/Adarsh619/Development-projects/tree/main/Personal-Finance-Dashboard">FinanceFlow</a> · <a href="https://github.com/Adarsh619/my-portfolio">Portfolio</a> · <a href="https://github.com/Adarsh619/Development-projects/tree/main/aizen-map">Aizen Map</a> · <a href="https://github.com/Adarsh619/Development-projects/tree/main/AI-Prompt-Lab">PromptLab</a> · <a href="https://github.com/Adarsh619/Development-projects/tree/main/calorie-tracker">Calorie Track</a></sub>
 </p>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
@@ -107,6 +110,8 @@ My path into development runs through two years of **tech support and IT recruit
       <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white" alt="LangGraph" />
       <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjZmZmZmZmIiAgZmlsbC1ydWxlPSJldmVub2RkIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPk9wZW5BSTwvdGl0bGU%2BPHBhdGggZD0iTTkuMjA1IDguNjU4di0yLjI2YzAtLjE5LjA3Mi0uMzMzLjIzOC0uNDI4bDQuNTQzLTIuNjE2Yy42MTktLjM1NyAxLjM1Ni0uNTIzIDIuMTE3LS41MjMgMi44NTQgMCA0LjY2MiAyLjIxMiA0LjY2MiA0LjU2NiAwIC4xNjcgMCAuMzU3LS4wMjQuNTQ3bC00LjcxLTIuNzU5YS43OTcuNzk3IDAgMDAtLjg1NiAwbC01Ljk3IDMuNDczem0xMC42MDkgOC44VjEyLjA2YzAtLjMzMy0uMTQzLS41Ny0uNDI5LS43MzdsLTUuOTctMy40NzMgMS45NS0xLjExOGEuNDMzLjQzMyAwIDAxLjQ3NiAwbDQuNTQzIDIuNjE3YzEuMzA5Ljc2IDIuMTg5IDIuMzc4IDIuMTg5IDMuOTQ4IDAgMS44MDgtMS4wNyAzLjQ3My0yLjc2IDQuMTYzek03LjgwMiAxMi43MDNsLTEuOTUtMS4xNDJjLS4xNjctLjA5NS0uMjM5LS4yMzgtLjIzOS0uNDI4VjUuODk5YzAtMi41NDUgMS45NS00LjQ3MiA0LjU5MS00LjQ3MiAxIDAgMS45MjcuMzMzIDIuNzEyLjkyOEw4LjIzIDUuMDY3Yy0uMjg1LjE2Ni0uNDI4LjQwNC0uNDI4LjczN3Y2Ljg5OHpNMTIgMTUuMTI4bC0yLjc5NS0xLjU3di0zLjMzTDEyIDguNjU4bDIuNzk1IDEuNTd2My4zM0wxMiAxNS4xMjh6bTEuNzk2IDcuMjNjLTEgMC0xLjkyNy0uMzMyLTIuNzEyLS45MjdsNC42ODYtMi43MTJjLjI4NS0uMTY2LjQyOC0uNDA0LjQyOC0uNzM3di02Ljg5OGwxLjk3NCAxLjE0MmMuMTY3LjA5NS4yMzguMjM4LjIzOC40Mjh2NS4yMzNjMCAyLjU0NS0xLjk3NCA0LjQ3Mi00LjYxNCA0LjQ3MnptLTUuNjM3LTUuMzAzbC00LjU0NC0yLjYxN2MtMS4zMDgtLjc2MS0yLjE4OC0yLjM3OC0yLjE4OC0zLjk0OEE0LjQ4MiA0LjQ4MiAwIDAxNC4yMSA2LjMyN3Y1LjQyM2MwIC4zMzMuMTQzLjU3MS40MjguNzM4bDUuOTQ3IDMuNDQ5LTEuOTUgMS4xMThhLjQzMi40MzIgMCAwMS0uNDc2IDB6bS0uMjYyIDMuOWMtMi42ODggMC00LjY2Mi0yLjAyMS00LjY2Mi00LjUxOSAwLS4xOS4wMjQtLjM4LjA0Ny0uNTdsNC42ODYgMi43MWMuMjg2LjE2Ny41NzEuMTY3Ljg1NiAwbDUuOTctMy40NDh2Mi4yNmMwIC4xOS0uMDcuMzMzLS4yMzcuNDI4bC00LjU0MyAyLjYxNmMtLjYxOS4zNTctMS4zNTYuNTIzLTIuMTE3LjUyM3ptNS44OTkgMi44M2E1Ljk0NyA1Ljk0NyAwIDAwNS44MjctNC43NTZDMjIuMjg3IDE4LjMzOSAyNCAxNS44NCAyNCAxMy4yOTZjMC0xLjY2NS0uNzEzLTMuMjgyLTEuOTk4LTQuNDQ4LjExOS0uNS4xOS0uOTk5LjE5LTEuNDk4IDAtMy40MDEtMi43NTktNS45NDctNS45NDYtNS45NDctLjY0MiAwLTEuMjYuMDk1LTEuODguMzFBNS45NjIgNS45NjIgMCAwMDEwLjIwNSAwYTUuOTQ3IDUuOTQ3IDAgMDAtNS44MjcgNC43NTdDMS43MTMgNS40NDcgMCA3Ljk0NSAwIDEwLjQ5YzAgMS42NjYuNzEzIDMuMjgzIDEuOTk4IDQuNDQ4LS4xMTkuNS0uMTkgMS0uMTkgMS40OTkgMCAzLjQwMSAyLjc1OSA1Ljk0NiA1Ljk0NiA1Ljk0Ni42NDIgMCAxLjI2LS4wOTUgMS44OC0uMzA5YTUuOTYgNS45NiAwIDAwNC4xNjIgMS43MTN6Ij48L3BhdGg%2BPC9zdmc%2B" alt="OpenAI" />
       <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white" alt="Claude Code" />
+      <img src="https://img.shields.io/badge/Groq-F55036?style=flat" alt="Groq" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Gemini" />
       <img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white" alt="Ollama" />
       <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face" />
       <img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" alt="Cursor" />
@@ -154,9 +159,9 @@ My path into development runs through two years of **tech support and IT recruit
 
 ## 🔭 Right now
 
-- 🔨 **Building:** [PaperWeave](https://github.com/Adarsh619/paperweave), an agentic GraphRAG assistant that answers AI-research questions from a 500-paper knowledge graph, with citations (FastAPI · LangGraph · Neo4j · Qdrant · Next.js)
+- 🚀 **Latest:** [PaperWeave](https://paperweave-woad.vercel.app), an agentic GraphRAG assistant that answers research questions from a 9,153-paper knowledge graph, with verified citations (FastAPI · LangGraph · Neo4j · Qdrant · Next.js)
 - 🌱 **Exploring next:** AI agents and tool calling, n8n workflow automation, CI/CD and cloud deployment
-- 💼 **Looking for:** Full-stack developer roles — Bengaluru or remote
+- 💼 **Looking for:** Full-stack & AI engineering roles — Bengaluru or remote
 
 <details>
 <summary><b>💼 Experience & education</b></summary>
@@ -164,12 +169,12 @@ My path into development runs through two years of **tech support and IT recruit
 
 | Role | Where | When |
 | --- | --- | --- |
-| **Full-Stack Developer Intern** | Nexvia Technologies | Oct 2026 – Present |
+| **Full-Stack Developer Intern** | Nexvia Technologies | Oct 2026 – Dec 2026 |
 | IT Recruiter | BlueRose Technologies | Jul 2026 – Sep 2026 |
 | Associate Staffing Specialist | FirstMeridian Global Services | Sep 2025 – Jul 2026 |
 | CRM / Technical Support | Altruist Technologies | Mar 2024 – Jan 2025 |
 
-**At Nexvia** I shipped two live platforms: [TaskFlow](https://taskflow-fs04.onrender.com), a multi-tenant SaaS project management platform with Django, React, Celery and Stripe billing, and [ShopSphere](https://shopsphere-fs01.vercel.app), a multi-vendor marketplace with split payments on Node.js, PostgreSQL and Elasticsearch. Both have CI/CD pipelines and 513 automated tests between them.
+**At Nexvia** I shipped two live platforms: [TaskFlow](https://taskflow-fs04.onrender.com), a multi-tenant SaaS project management platform with Node.js, TypeScript, Prisma, BullMQ, React and Stripe billing, and [ShopSphere](https://shopsphere-fs01.vercel.app), a multi-vendor marketplace with split payments on Node.js, PostgreSQL and Elasticsearch. Both have CI/CD pipelines and 526 automated tests between them.
 
 - 🎓 **B.Tech, Computer Science & Engineering** — Pydah College of Engineering & Technology (2017 – 2021)
 
@@ -186,4 +191,4 @@ I use `Claude Code` · `Cursor` · `OpenAI Codex` · `ChatGPT` for research, deb
 <br />
 
 <!-- <picture> keeps GitHub from turning the footer into a link -->
-<picture><img src="./assets/footer.svg" alt="Let's build something useful. Open to Frontend and Full-Stack roles · Bengaluru · Remote." width="100%" /></picture>
+<picture><img src="./assets/footer.svg" alt="Let's build something useful. Open to Full-Stack & AI roles · Bengaluru · Remote." width="100%" /></picture>
