@@ -22,7 +22,7 @@ My path into development runs through two years of **tech support and IT recruit
 - 🎯 **Focus** — SaaS platforms · marketplaces · AI-powered apps
 - 🎓 **Education** — B.Tech in Computer Science & Engineering
 
-<img src="./assets/stats.svg" alt="8 projects built · 4 live deployments · 513 automated tests at my internship · 3 certifications" width="100%" />
+<img src="./assets/stats.svg" alt="8 projects built · 4 live deployments · 513 automated tests at my internship · 2 certifications" width="100%" />
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
@@ -147,7 +147,6 @@ My path into development runs through two years of **tech support and IT recruit
 
 ## 📜 Certifications
 
-- 🏅 **Claude Code in Action** — Anthropic Academy · 2026
 - 🏅 **[Claude Code 101](https://academy.claude.com/verify/80f7188902bce1437f772a5087e10941)** — Anthropic Academy · 2026
 - 🏅 **[Claude 101](https://academy.claude.com/verify/8bf18b81bd8d56327177dbfdd3f8856d)** — Anthropic Academy · 2026
 
