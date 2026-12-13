@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://adarsh619.github.io/my-portfolio/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="62" /></a>
-  <a href="https://adarsh619.github.io/my-portfolio/assets/Adarsh_Pradhan_Resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume" height="62" /></a>
+  <a href="./assets/Adarsh_Pradhan_Resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume" height="62" /></a>
   <a href="https://www.linkedin.com/in/adarshpradhan02"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="62" /></a>
   <a href="https://aizenmap.netlify.app/"><img src="./assets/btn-live.svg" alt="Live demo: Aizen Map" height="62" /></a>
 </p>
