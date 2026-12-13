@@ -21,7 +21,7 @@ I build **SaaS platforms, marketplaces and AI-powered apps** with TypeScript, Re
 My path into development runs through two years of **tech support and IT recruitment**. Working with users and hiring teams taught me to turn vague requests into clear requirements, stay calm under pressure, and explain technical work to anyone — and I bring that to every feature I ship.
 
 - 🎯 **Focus** — SaaS platforms · marketplaces · AI-powered apps
-- 🎓 **Education** — B.Tech CSE · MCA (pursuing, Amity Online)
+- 🎓 **Education** — B.Tech in Computer Science & Engineering
 
 <img src="./assets/stats.svg" alt="8 projects built · 4 live deployments · 513 automated tests at my internship · 3 certifications" width="100%" />
 
@@ -90,7 +90,6 @@ My path into development runs through two years of **tech support and IT recruit
 
 **At Nexvia** I shipped two live platforms: [TaskFlow](https://taskflow-fs04.onrender.com), a multi-tenant SaaS project management platform with Django, React, Celery and Stripe billing, and [ShopSphere](https://shopsphere-fs01.vercel.app), a multi-vendor marketplace with split payments on Node.js, PostgreSQL and Elasticsearch. Both have CI/CD pipelines and 513 automated tests between them.
 
-- 🎓 **MCA** — Amity University Online (2026 – 2028, pursuing)
 - 🎓 **B.Tech, Computer Science & Engineering** — Pydah College of Engineering & Technology (2017 – 2021)
 
 </details>
